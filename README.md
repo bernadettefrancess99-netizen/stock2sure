@@ -192,7 +192,6 @@ Helps retailers review inventory records and monitor available stock.
 
 ![Stock2sure Inventory Report](Stock2sure-inventory-report.webp.png)
 
-
 **STOCK2SURE**
 
 *Know Your Stock. Control Your Sales. Protect Your Profit.*
