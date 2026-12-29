@@ -165,32 +165,32 @@ Explore the key features of Stock2sure through the screenshots below.
 ### 1. Login Page
 Secure access for registered Stock2sure users.
 
-![Stock2sure Login Page](stock2sure-login.webp.png)
+![Stock2sure Login Page](stock2sure-login.webp.jpg)
 
 ### 2. Dashboard
 Provides an overview of retail inventory and business activity.
 
-![Stock2sure Dashboard](stock2sure-dashboard.webp.png)
+![Stock2sure Dashboard](stock2sure-dashboard.webp.jpg)
 
 ### 3. Products Management
 Allows retailers to organise and manage their product records.
 
-![Stock2sure Products](Stock2sure-products.webp.png)
+![Stock2sure Products](Stock2sure-products.webp.jpg)
 
 ### 4. Stock-In Management
 Enables retailers to record newly received stock and update inventory quantities.
 
-![Stock2sure Stock-In](Stock2sure-stockin.webp.png)
+![Stock2sure Stock-In](Stock2sure-stockin.webp.jpg)
 
 ### 5. Sales Management
 Helps retailers record and monitor sales transactions.
 
-![Stock2sure Sales](Stock2sure-sales.webp.png)
+![Stock2sure Sales](Stock2sure-sales.webp.jpg)
 
 ### 6. Inventory Reports
 Helps retailers review inventory records and monitor available stock.
 
-![Stock2sure Inventory Report](Stock2sure-inventory-report.webp.png)
+![Stock2sure Inventory Report](Stock2sure-inventory-report.webp.jpg)
 
 **STOCK2SURE**
 
