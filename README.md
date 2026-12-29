@@ -159,6 +159,16 @@ We aim to build a solution that can serve retailers in Nigeria, across Africa an
 
 ---
 
+### Stock2sure Dashboard
+![Stock2sure Dashboard](screenshots/dashboard.png)
+
+### Product Management
+![Product Management](screenshots/products.png)
+
+### Sales Management
+![Sales Management](screenshots/sales.png)
+
+
 
 
 **STOCK2SURE**
