@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="stock2sure.logo.jpg" alt="stock2sure Logo" width="220">
+</p>
 # STOCK2SURE
 
 ### Smart Retail Inventory Management
