@@ -158,17 +158,39 @@ We aim to build a solution that can serve retailers in Nigeria, across Africa an
 **Live Product:** [https://stock2sure.onrender.com/#/login](https://stock2sure.onrender.com/#/login)
 
 ---
+## Application Screenshots
 
-### Stock2sure Dashboard
-![Stock2sure Dashboard](screenshots/dashboard.png)
+Explore the key features of Stock2sure through the screenshots below.
 
-### Product Management
-![Product Management](screenshots/products.png)
+### 1. Login Page
+Secure access for registered Stock2sure users.
 
-### Sales Management
-![Sales Management](screenshots/sales.png)
+![Stock2sure Login Page](stock2sure-login.webp.png)
 
+### 2. Dashboard
+Provides an overview of retail inventory and business activity.
 
+![Stock2sure Dashboard](stock2sure-dashboard.webp.png)
+
+### 3. Products Management
+Allows retailers to organise and manage their product records.
+
+![Stock2sure Products](Stock2sure-products.webp.png)
+
+### 4. Stock-In Management
+Enables retailers to record newly received stock and update inventory quantities.
+
+![Stock2sure Stock-In](Stock2sure-stockin.webp.png)
+
+### 5. Sales Management
+Helps retailers record and monitor sales transactions.
+
+![Stock2sure Sales](Stock2sure-sales.webp.png)
+
+### 6. Inventory Reports
+Helps retailers review inventory records and monitor available stock.
+
+![Stock2sure Inventory Report](Stock2sure-inventory-report.webp.png)
 
 
 **STOCK2SURE**
